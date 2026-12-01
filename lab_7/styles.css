@@ -1,0 +1,276 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #1f2430;
+  background-color: #f5f7fb;
+  line-height: 1.45;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+header#hero_container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+}
+
+header#hero_container .region-hero {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+header#hero_container #hero {
+  position: relative;
+  width: 100%;
+  min-height: 440px;
+  background: rgb(46, 49, 146) url("./_ Національний університет «Львівська політехніка»_files/img2157.jpg") no-repeat center top / cover;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 36px 20px;
+}
+
+header#hero_container #hero .shadow {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(16, 20, 66, 0.82), rgba(16, 20, 66, 0.18));
+  z-index: 1;
+  pointer-events: none;
+}
+
+header#hero_container #hero .container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1170px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-end;
+}
+
+header#hero_container #hero h2 {
+  margin: 0;
+  max-width: 900px;
+  font-size: 28px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+header#hero_container #hero h2 a {
+  color: #ffffff;
+  transition: opacity 0.25s ease;
+}
+
+header#hero_container #hero h2 a:hover {
+  opacity: 0.88;
+}
+
+header#hero_container #block-lpnushortcutstop4 .container-fluid {
+  width: 100%;
+  padding: 0;
+}
+
+header#hero_container #block-lpnushortcutstop4 .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: stretch;
+  margin: 0;
+}
+
+header#hero_container #block-lpnushortcutstop4 .row > a {
+  display: flex;
+  flex: 1 1 25%;
+  color: #ffffff;
+}
+
+header#hero_container #block-lpnushortcutstop4 [class*="shortcut-"] {
+  width: 100%;
+  padding: 18px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: filter 0.25s ease;
+}
+
+header#hero_container #block-lpnushortcutstop4 [class*="shortcut-"]:hover {
+  filter: brightness(1.08);
+}
+
+header#hero_container #block-lpnushortcutstop4 .shortcut-1 { background-color: #2e3192; }
+header#hero_container #block-lpnushortcutstop4 .shortcut-2 { background-color: #1f4e78; }
+header#hero_container #block-lpnushortcutstop4 .shortcut-3 { background-color: #1b6ca8; }
+header#hero_container #block-lpnushortcutstop4 .shortcut-4 { background-color: #2b2d42; }
+
+header#hero_container #block-lpnushortcutstop4 h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+}
+
+header#hero_container #block-lpnushortcutstop4 svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.main-container {
+  width: 100%;
+  max-width: 1170px;
+  margin: 0 auto;
+  padding: 36px 15px 48px;
+}
+
+.main-container .view-header h2 {
+  margin: 0 0 28px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #2e3192;
+}
+
+.main-container #block-views-block-front-page-news-block-3 .views-view-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.main-container #block-views-block-front-page-news-block-3 .views-view-grid .row {
+  display: contents;
+}
+
+.main-container #block-views-block-front-page-news-block-3 .views-col {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.main-container #block-views-block-front-page-news-block-3 .views-col > div,
+.main-container #block-views-block-front-page-news-block-3 .views-col > div > span,
+.main-container #block-views-block-front-page-news-block-3 .views-col a {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.main-container #block-views-block-front-page-news-block-3 .views-col a:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(46, 49, 146, 0.16);
+}
+
+.main-container #block-views-block-front-page-news-block-3 .news_teaser {
+  display: flex;
+  flex-direction: column;
+}
+
+.main-container #block-views-block-front-page-news-block-3 .news_teaser img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.main-container #block-views-block-front-page-news-block-3 .views-col a:hover .news_teaser img {
+  transform: scale(1.04);
+}
+
+.main-container #block-views-block-front-page-news-block-3 .news_teaser > span {
+  display: inline-block;
+  margin: 12px 14px 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #2e3192;
+  text-transform: uppercase;
+}
+
+.main-container #block-views-block-front-page-news-block-3 h3 {
+  margin: 0;
+  padding: 0 14px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #1f2430;
+  transition: color 0.2s ease;
+}
+
+.main-container #block-views-block-front-page-news-block-3 .views-col a:hover h3 {
+  color: #2e3192;
+}
+
+@media (max-width: 767px) {
+  header#hero_container #hero {
+    min-height: 280px;
+    padding: 20px 15px;
+  }
+
+  header#hero_container #hero h2 {
+    font-size: 20px;
+  }
+
+  header#hero_container #block-lpnushortcutstop4 .row > a {
+    flex: 0 0 100%;
+  }
+
+  .main-container #block-views-block-front-page-news-block-3 .views-view-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .main-container #block-views-block-front-page-news-block-3 .news_teaser img {
+    height: 200px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  header#hero_container #hero {
+    min-height: 360px;
+  }
+
+  header#hero_container #hero h2 {
+    font-size: 24px;
+  }
+
+  header#hero_container #block-lpnushortcutstop4 .row > a {
+    flex: 0 0 50%;
+  }
+
+  .main-container #block-views-block-front-page-news-block-3 .views-view-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+@media (min-width: 1024px) {
+  header#hero_container #hero {
+    min-height: 460px;
+  }
+
+  header#hero_container #block-lpnushortcutstop4 .row > a {
+    flex: 0 0 25%;
+  }
+
+  .main-container #block-views-block-front-page-news-block-3 .views-view-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
