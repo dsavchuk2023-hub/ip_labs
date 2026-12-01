@@ -404,7 +404,6 @@ header#hero_container .region-hero {
   }
 }
 
-/* Desktop: 1024px і більше */
 @media (min-width: 1024px) {
   #hero {
     min-height: 500px;
