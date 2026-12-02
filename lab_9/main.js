@@ -5,8 +5,8 @@ var a = 10;
 let b = 20;
 console.log(b); 
 
-console.log(c); 
 const c = 30;
+console.log(c); 
 
 
 // Завдання 2
