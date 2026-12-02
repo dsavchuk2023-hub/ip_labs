@@ -1,11 +1,11 @@
 // Завдання 1
-console.log(a); // undefined (var піднімається та ініціалізується значенням undefined)
+console.log(a);
 var a = 10;
 
-console.log(b); // ReferenceError: Cannot access 'b' before initialization (let недоступна до ініціалізації)
 let b = 20;
+console.log(b); 
 
-console.log(c); // ReferenceError: Cannot access 'c' before initialization (const недоступна до ініціалізації)
+console.log(c); 
 const c = 30;
 
 
