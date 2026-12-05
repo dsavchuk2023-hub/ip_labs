@@ -20,18 +20,6 @@ a {
   text-decoration: none;
 }
 
-a:link {
-  color: #0076A8;
-  text-decoration: none;
-  transition: color 0.5s ease-out;
-}
-
-a:visited {
-  color: #0076A8;
-  text-decoration: none;
-  transition: color 0.5s ease-out;
-}
-
 a:hover {
   color: #00A1E4;
   text-decoration: none;
@@ -86,7 +74,6 @@ header#hero_container .region-hero {
   font-weight: normal;
   text-align: center;
   margin: 0 0 2.4rem 0;
-  font-size: 2.2rem;
 }
 
 #hero a:link {
@@ -169,7 +156,6 @@ header#hero_container .region-hero {
   font-style: normal;
   font-weight: normal;
   margin: 0;
-  font-size: 1.5rem;
   text-align: center;
   display: flex;
   align-items: center;
