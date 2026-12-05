@@ -13,7 +13,6 @@ body {
   font-family: "Roboto Condensed";
   font-size: 1.8rem;
   line-height: 1.42857143;
-  color: #333333;
   background-color: #ffffff;
 }
 
@@ -68,8 +67,6 @@ header#hero_container .region-hero {
   background-position: center center !important;
   width: 100% !important;
   background-size: cover !important;
-  min-height: 200px;
-  background: rgb(46, 49, 146);
   display: flex;
   align-items: flex-end;
 }
@@ -165,11 +162,6 @@ header#hero_container .region-hero {
   align-items: center;
   justify-content: center;
   position: relative;
-}
-
-.shortcut-1,
-.shortcut-4 {
-  background: #252775;
 }
 
 #block-lpnushortcutstop4 h2 {
