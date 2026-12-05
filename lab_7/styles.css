@@ -163,6 +163,12 @@ header#hero_container .region-hero {
   gap: 0.6rem;
 }
 
+#block-lpnushortcutstop4 h2 span {
+max-width: 8em;
+line-height: 1.2;
+text-align: center;
+}
+
 #block-lpnushortcutstop4 h2 svg {
   color: #00A1E4;
   width: 1.8rem;
