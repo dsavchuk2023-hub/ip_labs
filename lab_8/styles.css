@@ -411,9 +411,4 @@ header#hero_container .region-hero {
     gap: 24px 20px;
   }
 }
-
-@media (min-width: 768px) {
-  #block-views-block-front-page-news-block-3 .views-view-grid {
-    grid-template-columns: 1fr 1fr;
-  }
 }
