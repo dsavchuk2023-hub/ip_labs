@@ -1,4 +1,3 @@
-// Завдання 1
 console.log(a);
 var a = 10;
 
@@ -35,12 +34,12 @@ const person = {
     age: 30
 };
 person.age = 31;
-person.city = "New York"; // Спрацює, додається нова властивість
+person.city = "New York";
 console.log(person); // { name: "John", age: 31, city: "New York" }
 person = { name: "Alice", age: 25 };
 
 Object.freeze(person);
-person.age = 40; // Зміна не відбудеться, оскільки об'єкт заморожено
+person.age = 40;
 console.log(person); // { name: "John", age: 31, city: "New York" }
 
 
