@@ -35,17 +35,17 @@ const person = {
 };
 person.age = 31;
 person.city = "New York";
-console.log(person); // { name: "John", age: 31, city: "New York" }
+console.log(person);
 person = { name: "Alice", age: 25 };
 
 Object.freeze(person);
 person.age = 40;
-console.log(person); // { name: "John", age: 31, city: "New York" }
+console.log(person);
 
 
 function checkType(value) {
     return typeof value;
 }
-console.log(checkType(10));      // "number"
-console.log(checkType("Hello")); // "string"
-console.log(checkType(null));    // "object"
+console.log(checkType(10));
+console.log(checkType("Hello"));
+console.log(checkType(null));
