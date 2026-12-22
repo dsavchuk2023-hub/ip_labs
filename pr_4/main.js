@@ -17,7 +17,7 @@ Product.prototype = Object.create(entityPrototype);
 Product.prototype.constructor = Product;
 
 Product.prototype.getSummary = function () {
-  return Товар "${this.name}" | Категорія: ${this.category} | Ціна: ${this.price} грн;
+  return 'Товар "${this.name}" | Категорія: ${this.category} | Ціна: ${this.price} грн';
 };
 
 function Order(id) {
@@ -43,13 +43,14 @@ Order.prototype.getSummary = function () {
   const itemsList = this.items
     .map(({ product, quantity }) => ${product.name} x${quantity})
     .join(", ");
-  return Замовлення #${this.id}: [${itemsList || "порожньо"}] | Сума: ${this.totalAmount} грн;
+  return 'Замовлення #${this.id}: [${itemsList || "порожньо"}] | Сума: ${this.totalAmount} грн';
 };
 
 function Customer(name) {
   this.name = name;
   this.orders = [];
 }
+
 Customer.prototype = Object.create(entityPrototype);
 Customer.prototype.constructor = Customer;
 
@@ -71,7 +72,7 @@ Customer.prototype.viewOrders = function () {
 };
 
 Customer.prototype.getSummary = function () {
-  return Клієнт: ${this.name} | Кількість замовлень: ${this.orders.length};
+  return 'Клієнт: ${this.name} | Кількість замовлень: ${this.orders.length}';
 };
 
 const laptop = new Product("Ноутбук Lenovo", 32000, "Ноутбуки");
