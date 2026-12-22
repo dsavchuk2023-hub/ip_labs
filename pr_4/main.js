@@ -17,7 +17,7 @@ Product.prototype = Object.create(entityPrototype);
 Product.prototype.constructor = Product;
 
 Product.prototype.getSummary = function () {
-  return Товар: "${this.name}" | Категорія: ${this.category} | Ціна: ${this.price} грн;
+  return Товар "${this.name}" | Категорія: ${this.category} | Ціна: ${this.price} грн;
 };
 
 function Order(id) {
