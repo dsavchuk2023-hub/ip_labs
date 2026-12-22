@@ -50,7 +50,6 @@ function Customer(name) {
   this.name = name;
   this.orders = [];
 }
-
 Customer.prototype = Object.create(entityPrototype);
 Customer.prototype.constructor = Customer;
 
