@@ -39,17 +39,16 @@ function processSet(set, callback) {
   });
 }
 
-console.log("Завдання 1 (findMax):", findMax(10, 25)); // 25
-console.log("Завдання 2 (subtract):", subtract(15, 6)); // 9
-console.log("Завдання 3 (sqrt):", sqrt(81)); // 9
-
-const gpSum = geometricProgression(4, 2, 3); // 2 + 6 + 18 + 54 = 80
-console.log("Завдання 4 (geometricProgression):", gpSum); // 80
+console.log("Завдання 1 (максимальне число):", findMax(10, 25));
+console.log("Завдання 2 (різниця а і б):", subtract(15, 6));
+console.log("Завдання 3 (корінь квадратний):", sqrt(81));
+const gpSum = geometricProgression(4, 2, 3);
+console.log("Завдання 4 (геометрична прогресія):", gpSum);
 
 const divideBy5 = createDivider(5);
-console.log("Завдання 5 (createDivider):", divideBy5(100)); // 20
+console.log("Завдання 5 (створення дільника):", divideBy5(100));
 
 const uniqueNumbers = new Set([1, 2, 3, 4]);
 const results = [];
 processSet(uniqueNumbers, (value) => results.push(value * 10));
-console.log("Завдання 6* (processSet):", results); // [10, 20, 30, 40]
+console.log("Завдання 6* (функція повернення):", results);
