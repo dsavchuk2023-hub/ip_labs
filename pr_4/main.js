@@ -17,7 +17,7 @@ Product.prototype = Object.create(entityPrototype);
 Product.prototype.constructor = Product;
 
 Product.prototype.getSummary = function () {
-  return 'Товар "${this.name}" | Категорія: ${this.category} | Ціна: ${this.price} грн';
+  return `Товар "${this.name}" | Категорія: ${this.category} | Ціна: ${this.price} грн`;
 };
 
 function Order(id) {
@@ -41,9 +41,9 @@ Order.prototype.addProduct = function (product, quantity = 1) {
 
 Order.prototype.getSummary = function () {
   const itemsList = this.items
-    .map(({ product, quantity }) => '${product.name} x${quantity}')
+    .map(({ product, quantity }) => `${product.name} x${quantity}`)
     .join(", ");
-  return 'Замовлення #${this.id}: [${itemsList || "порожньо"}] | Сума: ${this.totalAmount} грн';
+  return `Замовлення #${this.id}: [${itemsList || "порожньо"}] | Сума: ${this.totalAmount} грн`;
 };
 
 function Customer(name) {
@@ -63,7 +63,7 @@ Customer.prototype.addOrder = function (order) {
 };
 
 Customer.prototype.viewOrders = function () {
-  console.log('=== Замовлення клієнта: ${this.name} ===');
+  console.log(`=== Замовлення клієнта: ${this.name} ===`);
   if (this.orders.length === 0) {
     console.log("Замовлень ще немає.");
     return;
@@ -72,7 +72,7 @@ Customer.prototype.viewOrders = function () {
 };
 
 Customer.prototype.getSummary = function () {
-  return 'Клієнт: ${this.name} | Кількість замовлень: ${this.orders.length}';
+  return `Клієнт: ${this.name} | Кількість замовлень: ${this.orders.length}`;
 };
 
 const laptop = new Product("Ноутбук Lenovo", 32000, "Ноутбуки");
